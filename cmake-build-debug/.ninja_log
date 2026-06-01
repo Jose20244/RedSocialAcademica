@@ -1,0 +1,27 @@
+# ninja log v6
+44	791	8019817370973179	CMakeFiles/RedSocialAcademica.dir/data/CSVLoader.cpp.obj	c29c340d8180a30a
+495	1083	8019791647098216	CMakeFiles/RedSocialAcademica.dir/structures/ListaProyectos.cpp.obj	b9d8b328d7093795
+40	902	8019817370933180	CMakeFiles/RedSocialAcademica.dir/system/RedAcademica.cpp.obj	6d8520eb70ec7809
+35	591	8019817370883162	CMakeFiles/RedSocialAcademica.dir/main.cpp.obj	b8428116c98d98b2
+903	1151	8019817379561301	RedSocialAcademica.exe	183e4c4db069fa8a
+3	261	8019818887027987	build.ninja	86e7ae1643ac8d60
+3	261	8019818886961010	C:/Users/Usuario/CLionProjects/Deshacer/RedSocialAcademica/cmake-build-debug/cmake_install.cmake	86e7ae1643ac8d60
+28	417	8019780779244345	CMakeFiles/RedSocialAcademica.dir/structures/HasTable.cpp.obj	6f0b9e6ca56c3c1b
+37	659	8019814805158231	CMakeFiles/RedSocialAcademica.dir/structures/HashTable.cpp.obj	fcd52b057e3847c9
+3	243	8019818887027987	build.ninja	86e7ae1643ac8d60
+3	243	8019818887027987	C:/Users/Usuario/CLionProjects/Deshacer/RedSocialAcademica/cmake-build-debug/cmake_install.cmake	86e7ae1643ac8d60
+29	615	8019818888024106	CMakeFiles/RedSocialAcademica.dir/main.cpp.obj	b8428116c98d98b2
+38	811	8019818888115240	CMakeFiles/RedSocialAcademica.dir/structures/HashTable.cpp.obj	fcd52b057e3847c9
+34	984	8019818888075230	CMakeFiles/RedSocialAcademica.dir/system/RedAcademica.cpp.obj	6d8520eb70ec7809
+616	1329	8019818893889049	CMakeFiles/RedSocialAcademica.dir/structures/ListaProyectos.cpp.obj	b9d8b328d7093795
+811	1553	8019818895852379	CMakeFiles/RedSocialAcademica.dir/data/CSVLoader.cpp.obj	c29c340d8180a30a
+1553	1791	8019818903267641	RedSocialAcademica.exe	b80b9c6ab85651a1
+8	659	8019820611325906	CMakeFiles/RedSocialAcademica.dir/main.cpp.obj	b8428116c98d98b2
+19	844	8019820611431227	CMakeFiles/RedSocialAcademica.dir/data/CSVLoader.cpp.obj	c29c340d8180a30a
+6	461	8019820816144002	CMakeFiles/RedSocialAcademica.dir/main.cpp.obj	b8428116c98d98b2
+11	715	8019820816194035	CMakeFiles/RedSocialAcademica.dir/system/RedAcademica.cpp.obj	6d8520eb70ec7809
+715	861	8019820823238232	RedSocialAcademica.exe	b80b9c6ab85651a1
+8	701	8019822398520533	CMakeFiles/RedSocialAcademica.dir/system/RedAcademica.cpp.obj	6d8520eb70ec7809
+701	848	8019822405461318	RedSocialAcademica.exe	b80b9c6ab85651a1
+5	518	8019824807292539	CMakeFiles/RedSocialAcademica.dir/structures/ListaProyectos.cpp.obj	b9d8b328d7093795
+519	673	8019824812415864	RedSocialAcademica.exe	b80b9c6ab85651a1

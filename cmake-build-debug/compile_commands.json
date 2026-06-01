@@ -1,0 +1,32 @@
+[
+{
+  "directory": "C:/Users/Usuario/CLionProjects/Deshacer/RedSocialAcademica/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.3\\bin\\mingw\\bin\\G__~1.EXE -g -fdiagnostics-color=always -o CMakeFiles\\RedSocialAcademica.dir\\main.cpp.obj -c C:\\Users\\Usuario\\CLionProjects\\Deshacer\\RedSocialAcademica\\main.cpp",
+  "file": "C:/Users/Usuario/CLionProjects/Deshacer/RedSocialAcademica/main.cpp",
+  "output": "C:/Users/Usuario/CLionProjects/Deshacer/RedSocialAcademica/cmake-build-debug/CMakeFiles/RedSocialAcademica.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/Usuario/CLionProjects/Deshacer/RedSocialAcademica/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.3\\bin\\mingw\\bin\\G__~1.EXE -g -fdiagnostics-color=always -o CMakeFiles\\RedSocialAcademica.dir\\system\\RedAcademica.cpp.obj -c C:\\Users\\Usuario\\CLionProjects\\Deshacer\\RedSocialAcademica\\system\\RedAcademica.cpp",
+  "file": "C:/Users/Usuario/CLionProjects/Deshacer/RedSocialAcademica/system/RedAcademica.cpp",
+  "output": "C:/Users/Usuario/CLionProjects/Deshacer/RedSocialAcademica/cmake-build-debug/CMakeFiles/RedSocialAcademica.dir/system/RedAcademica.cpp.obj"
+},
+{
+  "directory": "C:/Users/Usuario/CLionProjects/Deshacer/RedSocialAcademica/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.3\\bin\\mingw\\bin\\G__~1.EXE -g -fdiagnostics-color=always -o CMakeFiles\\RedSocialAcademica.dir\\structures\\HashTable.cpp.obj -c C:\\Users\\Usuario\\CLionProjects\\Deshacer\\RedSocialAcademica\\structures\\HashTable.cpp",
+  "file": "C:/Users/Usuario/CLionProjects/Deshacer/RedSocialAcademica/structures/HashTable.cpp",
+  "output": "C:/Users/Usuario/CLionProjects/Deshacer/RedSocialAcademica/cmake-build-debug/CMakeFiles/RedSocialAcademica.dir/structures/HashTable.cpp.obj"
+},
+{
+  "directory": "C:/Users/Usuario/CLionProjects/Deshacer/RedSocialAcademica/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.3\\bin\\mingw\\bin\\G__~1.EXE -g -fdiagnostics-color=always -o CMakeFiles\\RedSocialAcademica.dir\\structures\\ListaProyectos.cpp.obj -c C:\\Users\\Usuario\\CLionProjects\\Deshacer\\RedSocialAcademica\\structures\\ListaProyectos.cpp",
+  "file": "C:/Users/Usuario/CLionProjects/Deshacer/RedSocialAcademica/structures/ListaProyectos.cpp",
+  "output": "C:/Users/Usuario/CLionProjects/Deshacer/RedSocialAcademica/cmake-build-debug/CMakeFiles/RedSocialAcademica.dir/structures/ListaProyectos.cpp.obj"
+},
+{
+  "directory": "C:/Users/Usuario/CLionProjects/Deshacer/RedSocialAcademica/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.3\\bin\\mingw\\bin\\G__~1.EXE -g -fdiagnostics-color=always -o CMakeFiles\\RedSocialAcademica.dir\\data\\CSVLoader.cpp.obj -c C:\\Users\\Usuario\\CLionProjects\\Deshacer\\RedSocialAcademica\\data\\CSVLoader.cpp",
+  "file": "C:/Users/Usuario/CLionProjects/Deshacer/RedSocialAcademica/data/CSVLoader.cpp",
+  "output": "C:/Users/Usuario/CLionProjects/Deshacer/RedSocialAcademica/cmake-build-debug/CMakeFiles/RedSocialAcademica.dir/data/CSVLoader.cpp.obj"
+}
+]
